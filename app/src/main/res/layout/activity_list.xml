@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp">
+    <TextView android:id="@+id/tvHeading" style="@style/App.Title" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:padding="8dp"/>
+    <TextView android:id="@+id/tvEmpty" style="@style/App.Body" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:padding="8dp" android:text="@string/no_bookmarks"
+        android:visibility="gone"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:id="@+id/list" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical"/>
+    </ScrollView>
+</LinearLayout>

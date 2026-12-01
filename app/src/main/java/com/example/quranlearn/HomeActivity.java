@@ -25,9 +25,22 @@ public class HomeActivity extends AppCompatActivity {
             View card = getLayoutInflater().inflate(R.layout.item_module, grid, false);
             ((ImageView) card.findViewById(R.id.imgIcon)).setImageResource(icons[i]);
             ((TextView) card.findViewById(R.id.tvTitle)).setText(names[i]);
-            String n = names[i];
-            card.setOnClickListener(v -> Toast.makeText(this, getString(R.string.opening, n), Toast.LENGTH_SHORT).show());
+            final int k = i;
+            card.setOnClickListener(v -> open(k, names[k]));
             grid.addView(card);
         }
+    }
+
+    /** Icon index -> screen: 0 Surahs, 2 Translation, 3 Bookmarks, 5 Settings (1 and 4 are placeholders). */
+    private void open(int k, String name) {
+        Class<?>[] targets = {SurahListActivity.class, null, TranslationActivity.class,
+                SurahListActivity.class, null, SettingsActivity.class};
+        if (targets[k] == null) {
+            Toast.makeText(this, getString(R.string.coming_soon, name), Toast.LENGTH_SHORT).show();
+            return;
+        }
+        Intent i = new Intent(this, targets[k]);
+        if (k == 3) i.putExtra("mode", "bookmarks");
+        startActivity(i);
     }
 }

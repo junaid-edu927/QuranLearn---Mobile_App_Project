@@ -53,4 +53,21 @@
     <string name="err_mismatch">Passwords do not match</string>
     <string name="err_invalid_login">Invalid username or password</string>
     <string name="err_no_account">No account found with this email</string>
+
+    <string name="surahs_title">Surahs (last 10)</string>
+    <string name="translation_title">English translation</string>
+    <string name="bookmarks_title">Bookmarks</string>
+    <string name="no_bookmarks">No bookmarks yet</string>
+    <string name="ayah_count">%1$d ayahs</string>
+    <string name="ayah_no">Ayah %1$d</string>
+    <string name="bookmark">☆ Bookmark</string>
+    <string name="bookmarked">★ Bookmarked</string>
+    <string name="coming_soon">%1$s – coming soon</string>
+    <string name="settings_title">Settings</string>
+    <string name="dark_mode">Dark mode</string>
+    <string name="show_translation">Show English translation under each ayah</string>
+    <string name="arabic_size">Arabic text size</string>
+    <string name="reset_bookmarks">Reset bookmarks (last 2 Surahs)</string>
+    <string name="bookmarks_reset">Bookmarks reset</string>
+    <string name="preview_ar" translatable="false">قُلْ هُوَ اللَّهُ أَحَدٌ</string>
 </resources>

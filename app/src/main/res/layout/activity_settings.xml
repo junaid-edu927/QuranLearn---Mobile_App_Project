@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp">
+    <TextView style="@style/App.Title" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="8dp" android:text="@string/settings_title"/>
+
+    <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swDark"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp"
+        android:padding="8dp" android:text="@string/dark_mode" android:textColor="@color/text" android:textSize="16sp"/>
+    <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swTranslation"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp"
+        android:padding="8dp" android:text="@string/show_translation" android:textColor="@color/text" android:textSize="16sp"/>
+
+    <TextView style="@style/App.Text" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="16dp" android:padding="8dp" android:text="@string/arabic_size"/>
+    <com.google.android.material.slider.Slider android:id="@+id/slider" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:valueFrom="18" android:valueTo="40" android:stepSize="2"
+        android:value="28"/>
+    <TextView android:id="@+id/tvPreview" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:padding="8dp" android:text="@string/preview_ar"
+        android:textColor="@color/primary" android:textDirection="rtl"/>
+
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnReset"
+        style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent"
+        android:layout_height="56dp" android:layout_marginTop="24dp" android:text="@string/reset_bookmarks"/>
+</LinearLayout>
